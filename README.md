@@ -6,9 +6,8 @@ O projeto é um organizador de arquivo simples com uma GUI intuitiva, utilizando
 
 ## Funcionalidades
 
-O organizador consegue arrumar essas extensões de arquivo:
-
-**Imagens:** .png e .jpg
-**Documentos:** .pdf
-**Comprimido:** .zip e .rar
-**Vídeos/Áudio:** .mp3, .wav e .mp4
+O organizador consegue arrumar esses tipos de extensões de arquivo:
+- **Imagens:** .png e .jpg
+- **Documentos:** .pdf
+- **Comprimido:** .zip e .rar
+- **Vídeos/Áudio:** .mp3, .wav e .mp4
